@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Loading…</title>
+<meta name="description" content=""/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body data-page="collection">
+
+<div id="cur"></div><div id="cur-r"></div>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-logo" data-brand></a>
+  <ul class="nav-links"></ul>
+  <a href="contact.html" class="nav-contact">Visit Store</a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-menu"></div>
+
+<div class="page-hdr">
+  <div class="page-hdr-bg"></div>
+  <div class="wrap">
+    <p class="t-label reveal" data-cfg="collection.label">SS 2025</p>
+    <h1 class="t-display reveal" data-d="1" data-cfg="collection.title">Collection</h1>
+    <p class="t-body mt-sm reveal" data-d="2" style="max-width:440px;" data-cfg="collection.description"></p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="filter-bar" data-render-filters></div>
+</div>
+
+<section style="padding-bottom:var(--gap);">
+  <div class="wrap">
+    <div class="prod-grid" data-render-products></div>
+  </div>
+</section>
+
+<section class="sec" style="background:var(--bg2);border-top:1px solid var(--border);">
+  <div class="wrap tc">
+    <p class="t-label reveal" data-cfg="collection.howToBuyLabel">How to Buy</p>
+    <h2 class="t-h1 reveal" data-d="1" style="margin:16px auto 20px;max-width:560px;" data-cfg-html="collection.howToBuyTitle"></h2>
+    <p class="t-body reveal" data-d="2" style="max-width:400px;margin:0 auto 40px;" data-cfg="collection.howToBuyText"></p>
+    <div class="flex fxc gap-md reveal" data-d="3" style="justify-content:center;flex-wrap:wrap;">
+      <a href="#" target="_blank" class="btn btn-primary" data-home-cta="whatsapp"><span data-cfg="collection.howToBuyBtn1">WhatsApp Us</span><span class="arr">→</span></a>
+      <a href="contact.html" class="btn btn-outline" data-home-cta="contact"><span data-cfg="collection.howToBuyBtn2">Find Store</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-logo" data-brand></div>
+      <ul class="footer-links" data-render-nav-footer></ul>
+    </div>
+    <div class="footer-bot">
+      <p class="footer-copy"></p>
+      <ul class="footer-links" data-render-social></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/config.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
